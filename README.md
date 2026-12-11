@@ -1,4 +1,4 @@
-# Openbao Ansible Role Collection
+# Openbao Ansible Collection
 
 This repository contains an Ansible role Collection. The collection contains roles to install and configure [OpenBao](https://www.openbao.org) clusters on servers and to back up OpenBao Raft storage.
 

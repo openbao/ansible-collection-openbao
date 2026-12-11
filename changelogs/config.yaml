@@ -29,5 +29,5 @@ sections:
     - Known Issues
   - - doc_changes
     - Documentation Changes
-title: "OpenBao Ansible Role Collection"
+title: "OpenBao Ansible Collection"
 trivial_section_name: trivial

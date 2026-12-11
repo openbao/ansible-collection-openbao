@@ -1,4 +1,4 @@
-# Contributing to OpenBao Ansible Role Collection
+# Contributing to OpenBao Ansible Collection
 
 **Please note:** We take OpenBao's security and our users' trust very seriously.
 If you believe you have found a security issue in OpenBao, please responsibly
